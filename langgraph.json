@@ -1,7 +1,8 @@
 {
   "node_version": "20",
   "graphs": {
-    "agent": "./src/graph/factory.ts:graph"
+    "agent": "./src/graph/factory.ts:graph",
+    "content-pipeline": "./src/graph/content-pipeline/factory.ts:contentPipeline"
   },
   "env": ".env",
   "dependencies": ["."],
